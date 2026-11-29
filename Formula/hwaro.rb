@@ -6,7 +6,7 @@
 class Hwaro < Formula
   desc "Lightweight and fast static site generator (SSG) written in Crystal"
   homepage "https://github.com/hahwul/hwaro"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
@@ -14,24 +14,24 @@ class Hwaro < Formula
     # every Homebrew-linked dylib (OpenSSL and its deps) next to the binary and
     # rewrites load paths to @executable_path/lib, so no brew dependency is needed.
     on_arm do
-      url "https://github.com/hahwul/hwaro/releases/download/v1.0.0/hwaro-v1.0.0-osx-arm64.tar.gz"
-      sha256 "0dccb1a42500635a99f92bd3dc194a3a5bcdbf267986f6cb295f32997a3c219d"
+      url "https://github.com/hahwul/hwaro/releases/download/v1.1.0/hwaro-v1.1.0-osx-arm64.tar.gz"
+      sha256 "c56a037b3de5b5aace9593716de0ba216fbb4d44f2a454a6bc2a0950804a9713"
     end
     on_intel do
-      url "https://github.com/hahwul/hwaro/releases/download/v1.0.0/hwaro-v1.0.0-osx-x86_64.tar.gz"
-      sha256 "44c2884c9db81241503de56916de88ca0ffe491eed6994005dfedc46d05afee7"
+      url "https://github.com/hahwul/hwaro/releases/download/v1.1.0/hwaro-v1.1.0-osx-x86_64.tar.gz"
+      sha256 "05b17914d6766e51613b2207a11e9661ccf708277d0e507c62f77e50f700b89f"
     end
   end
 
   on_linux do
     # Linux release binaries are statically linked (musl), so they are self-contained.
     on_arm do
-      url "https://github.com/hahwul/hwaro/releases/download/v1.0.0/hwaro-v1.0.0-linux-arm64"
-      sha256 "62fd8d8e0a85979bae6386f9aeb72c0ea404e2f24eb6e450fe579c38fffed0e1"
+      url "https://github.com/hahwul/hwaro/releases/download/v1.1.0/hwaro-v1.1.0-linux-arm64"
+      sha256 "8b0fde66b594d359522bfd804a98c3c9873100ab8d7fcd77283a25dd45c98c3e"
     end
     on_intel do
-      url "https://github.com/hahwul/hwaro/releases/download/v1.0.0/hwaro-v1.0.0-linux-x86_64"
-      sha256 "899b399f76268d1a942e40e18f64b6a74da482c77e7010bd293d9dd15d78abf6"
+      url "https://github.com/hahwul/hwaro/releases/download/v1.1.0/hwaro-v1.1.0-linux-x86_64"
+      sha256 "4a593356a8e39059a0d7231fe5acb20a52ce906629fb3f5b9a729f387921d4db"
     end
   end
 
